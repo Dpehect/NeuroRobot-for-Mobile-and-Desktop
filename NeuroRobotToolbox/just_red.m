@@ -1,0 +1,1 @@
+esp32WebsocketClient.send('d:0,255,0,0;d:1,255,0,0;d:2,255,0,0;d:3,255,0,0;') %% off
